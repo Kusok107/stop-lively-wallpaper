@@ -21,8 +21,3 @@ You can easily customize the script by editing the source code:
    ```bash
    python stop_lively.py
    ```
-   ```
-3. Запустите скрипт:
-   ```bash
-   python stop_lively.py
-   ```
