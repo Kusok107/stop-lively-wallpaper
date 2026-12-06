@@ -13,11 +13,16 @@ You can easily customize the script by editing the source code:
 ## Installation & Usage
 
 1. Make sure you have **Python 3** installed on your system.
-2. Install the required `psutil` library via terminal or command prompt:
+2. Clone the repository or download the source code:
    ```bash
-   pip install psutil
+   git clone https://github.com
+   cd stop-lively-wallpaper
    ```
-3. Run the script:
+3. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Run the script:
    ```bash
    python stop_lively.py
    ```
